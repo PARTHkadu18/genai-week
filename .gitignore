@@ -1,0 +1,33 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & test/lint artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter notebooks (if added in later days)
+.ipynb_checkpoints/
+
+# Local vector stores, DBs, and saved chat transcripts
+*.sqlite
+*.sqlite3
+*.db
+chroma_db/
+transcripts/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
