@@ -1,0 +1,42 @@
+[
+  {
+    "question": "What BLEU scores did the Transformer achieve on the WMT 2014 English-to-German and English-to-French translation tasks?",
+    "expected_source": "attention_is_all_you_need.pdf"
+  },
+  {
+    "question": "In the Transformer position-wise feed-forward networks, what are the dimensionalities d_model and d_ff?",
+    "expected_source": "attention_is_all_you_need.pdf"
+  },
+  {
+    "question": "What does BERT stand for, and what GLUE score, MultiNLI accuracy, and SQuAD v1.1 Test F1 did it obtain?",
+    "expected_source": "bert_paper.pdf"
+  },
+  {
+    "question": "What batch size, number of epochs, and candidate fine-tuning learning rates were used for BERT across GLUE tasks?",
+    "expected_source": "bert_paper.pdf"
+  },
+  {
+    "question": "How many chain-of-thought exemplars did PaLM 540B use to reach state-of-the-art accuracy on the GSM8K math word problem benchmark?",
+    "expected_source": "chain_of_thought.pdf"
+  },
+  {
+    "question": "What three categories of reasoning tasks does chain-of-thought prompting improve across three large language models?",
+    "expected_source": "chain_of_thought.pdf"
+  },
+  {
+    "question": "Compared to GPT-3 175B fine-tuned with Adam, by how much does LoRA reduce trainable parameters and GPU memory requirement?",
+    "expected_source": "lora_paper.pdf"
+  },
+  {
+    "question": "What happens to performance when more than 256 special tokens are used for prefix-embedding tuning or more than 32 for prefix-layer tuning?",
+    "expected_source": "lora_paper.pdf"
+  },
+  {
+    "question": "In the RAG paper, what are the parametric memory and non-parametric memory components?",
+    "expected_source": "rag_paper.pdf"
+  },
+  {
+    "question": "How did RAG perform on the 3-way FEVER fact verification task compared to state-of-the-art pipeline systems?",
+    "expected_source": "rag_paper.pdf"
+  }
+]
