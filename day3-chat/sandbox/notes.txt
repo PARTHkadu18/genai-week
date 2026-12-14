@@ -1,0 +1,12 @@
+Sprint Notes - Agent Build (Day 3)
+
+Goals for this week:
+1. Build a safe AST-based calculator tool (no eval).
+2. Add DuckDuckGo web search returning top 3 titles and snippets.
+3. Enforce a strict sandbox/ directory boundary for file reads.
+4. Cap the agent loop at 8 iterations and log every tool call.
+
+Key Decisions:
+- Use OpenRouter with a tool-calling compatible model (openai/gpt-4o-mini).
+- Return tool errors back to the model instead of crashing the loop.
+- Store evaluation logs and a Mermaid loop diagram in README.md.

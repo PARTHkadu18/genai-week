@@ -1,0 +1,6 @@
+Infrastructure Metrics (Q4)
+
+Active worker nodes: 14
+Monthly cost per node (USD): 125
+Average tool latency (ms): 180
+Max allowed agent iterations: 8

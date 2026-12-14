@@ -1,0 +1,5 @@
+Reading List & Follow-ups
+
+- Review OpenAI function calling JSON schema specification.
+- Test path traversal edge cases (../secret, /etc/passwd, symlinks).
+- Verify two-step tool chaining (e.g., read metrics then calculate totals).
