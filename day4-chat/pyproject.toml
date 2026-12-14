@@ -1,0 +1,19 @@
+[project]
+name = "day4-langgraph"
+version = "0.1.0"
+description = "Three LangGraph agents: ReAct tool agent, Agentic RAG, and Reflection self-critique"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=0.5.0",
+    "duckduckgo-search>=6.0.0",
+    "langchain-core>=0.3.0",
+    "langchain-openai>=0.2.0",
+    "langgraph>=0.2.0",
+    "python-dotenv>=1.0.0",
+    "sentence-transformers>=3.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
